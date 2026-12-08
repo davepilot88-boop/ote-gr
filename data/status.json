@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-08T11:49:28.023407+00:00",
+  "checkedAt": "2026-12-08T23:29:20.929819+00:00",
   "days": {
     "today": {
-      "date": "08.12.2026",
+      "date": "09.12.2026",
       "state": "available"
     },
     "tomorrow": {
-      "date": "09.12.2026",
+      "date": "10.12.2026",
       "state": "unpublished"
     }
   }
