@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-18T21:52:52.621317+00:00",
+  "checkedAt": "2026-12-19T01:13:23.490517+00:00",
   "days": {
     "today": {
-      "date": "18.12.2026",
+      "date": "19.12.2026",
       "state": "available"
     },
     "tomorrow": {
-      "date": "19.12.2026",
-      "state": "available"
+      "date": "20.12.2026",
+      "state": "unpublished"
     }
   }
 }
