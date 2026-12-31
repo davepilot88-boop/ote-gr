@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T12:10:57.728415+00:00",
+  "checkedAt": "2026-12-31T20:10:58.876372+00:00",
   "days": {
     "today": {
       "date": "31.12.2026",
@@ -7,7 +7,7 @@
     },
     "tomorrow": {
       "date": "01.01.2027",
-      "state": "unpublished"
+      "state": "available"
     }
   }
 }
